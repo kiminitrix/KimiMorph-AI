@@ -1,0 +1,7 @@
+{
+  "name": "KimiMorph AI",
+  "description": "A high-fidelity AI image transformer that preserves your real identity while changing clothing, backgrounds, and visual styles using advanced Gemini models.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
